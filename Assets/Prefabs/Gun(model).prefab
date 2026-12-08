@@ -189,4 +189,7 @@ MonoBehaviour:
   gunRange: 20
   damage: 20
   fireRate: 0.5
-  gun: {fileID: 0}
+  recoilForce: 1
+  torqueForce: 1
+  bulletPrefab: {fileID: 0}
+  bulletSpeed: 50
