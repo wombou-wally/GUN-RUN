@@ -10,7 +10,6 @@ public class Enemy : MonoBehaviour, IDamageable
         Debug.Log("Health:" + health);
         if (health <= 0)
         {
-            
             Debug.Log("Death");
         }
     }
